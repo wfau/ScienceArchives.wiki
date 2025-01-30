@@ -2,7 +2,16 @@
 * Public IP: 192.41.122.207
 * OS: ubuntu-jammy
 * OpenStack details: Flavour = qserv-utility (4 core, 16GB, 50GB root disk), Networks = VDFS, CephFS
-* Storage: MOONS-data, 1TB volume, /dev/vdb
+* Storage: moons-archive, 1TB volume, /dev/vdb1 - moons-flatfiles, 10TB volume, /dev/vdc1
+* Python Env: 
+
+***
+
+**Host: moons-web**
+* Public IP: 192.41.122.237
+* OS: ubuntu-noble
+* OpenStack details: Flavour = qserv-utility (4 core, 16GB, 50GB root disk), Networks = VDFS, CephFS
+* Storage: nfs mount of moons-flatfiles from moons-archive server
 * Python Env: 
 
 ***
